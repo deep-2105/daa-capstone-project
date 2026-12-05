@@ -1,0 +1,15 @@
+from,to,weight
+Airport,Mall,4
+Airport,Stadium,7
+Airport,University,6
+Hospital,Station,5
+Hospital,University,3
+Library,Park,3
+Library,Station,4
+Mall,Market,4
+Mall,Stadium,5
+Market,Park,2
+Market,Stadium,5
+Museum,Park,7
+Museum,Stadium,3
+Station,Market,6
